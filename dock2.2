@@ -1,0 +1,12 @@
+# Use supported Java image
+FROM eclipse-temurin:17-jdk
+
+WORKDIR /app
+
+COPY loginapp.java .
+
+RUN javac loginapp.java
+
+EXPOSE 4080
+
+CMD ["java", "loginapp"]
